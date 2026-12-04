@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e479-cdx-capability-dominance-2026-11-29",
+  "seal": "OMEGA-000000915",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T12:36:21Z",
+  "sealed_merkle_root": "549d536d3076dbac453bad0a0e54ee2d9ac2356519cb679428ca9191d89fe067",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ }
+]
